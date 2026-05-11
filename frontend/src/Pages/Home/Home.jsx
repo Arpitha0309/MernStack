@@ -53,7 +53,7 @@ const Home = () => {
               marginTop: "1rem",
             }}
           >
-            Pravalika
+          Arpitha's App 
           </Title>
 
           <Text
